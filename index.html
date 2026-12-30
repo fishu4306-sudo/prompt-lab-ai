@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prompt Lab 提示詞煉成所：用即時提示詞生成器、AI 回覆偵錯掃描及限時清晰度挑戰，學習負責任地使用生成式人工智能。">
+  <meta name="theme-color" content="#08090f">
+  <meta property="og:title" content="Prompt Lab｜提示詞煉成所">
+  <meta property="og:description" content="好指令不是咒語，而是把角色、任務、背景、限制和格式說清楚。">
+  <meta property="og:type" content="website">
+  <title>Prompt Lab｜提示詞煉成所</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="Prompt Lab 返回首頁">
+        <span class="logo-mark" aria-hidden="true"><b>&gt;</b><i>_</i></span>
+        <span class="logo-text"><strong>PROMPT<span>//</span>LAB</strong><small>提示詞煉成所</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">開啟選單</span><i></i><i></i>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主要導覽">
+        <a href="#builder"><b>01</b> 指令生成器</a>
+        <a href="#scanner"><b>02</b> 偵錯掃描</a>
+        <a href="#sprint"><b>03</b> 清晰度衝刺</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-orb orb-a" aria-hidden="true"></div>
+      <div class="hero-orb orb-b" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="system-tag"><span>●</span> SYSTEM ONLINE // AI LITERACY ARCADE</p>
+          <h1 id="hero-title">把一句話<br>煉成<span data-text="好指令">好指令</span></h1>
+          <p class="hero-lead">AI 不是許願池。好的提示詞像一張清楚的工作單：交代角色、任務、背景、限制和輸出格式。戴上你的終端手套，完成三場未來實驗。</p>
+          <div class="hero-buttons">
+            <a class="neon-button pink" href="#builder">開始煉成 <span>↗</span></a>
+            <a class="line-button" href="#scanner">先檢查 AI 回覆</a>
+          </div>
+          <div class="hero-metrics">
+            <div><b>03</b><span>互動實驗</span></div>
+            <div><b>05</b><span>提示詞零件</span></div>
+            <div><b>01</b><span>清醒使用者</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="霓虹提示詞核心插畫">
+          <img src="assets/hero-core.svg" width="720" height="680" alt="由提示詞晶片、對話框、眼睛與掃描光圈組成的原創未來實驗室插畫。">
+          <div class="float-chip chip-one">ROLE: 中學老師</div>
+          <div class="float-chip chip-two">FORMAT: 步驟清單</div>
+          <div class="float-chip chip-three">VERIFY: ON</div>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span>SCROLL TO BOOT</span><i></i></div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>PROMPT ENGINEERING</span><i>✦</i><span>CRITICAL THINKING</span><i>✦</i><span>VERIFY OUTPUT</span><i>✦</i><span>NO MAGIC WORDS</span><i>✦</i>
+        <span>PROMPT ENGINEERING</span><i>✦</i><span>CRITICAL THINKING</span><i>✦</i><span>VERIFY OUTPUT</span><i>✦</i><span>NO MAGIC WORDS</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="section builder-section" id="builder" aria-labelledby="builder-title">
+      <div class="section-head reveal">
+        <p class="section-code">MODULE_01 // PROMPT GENERATOR</p>
+        <h2 id="builder-title">指令生成器：<span>把模糊想法拆成零件</span></h2>
+        <p>選擇角色、任務、受眾、格式和限制。右邊的終端會即時重組提示詞，清晰度指針也會跟着更新。</p>
+      </div>
+
+      <div class="builder-console reveal">
+        <form class="builder-controls" id="prompt-builder" novalidate>
+          <div class="control-group">
+            <label class="control-label"><span>01</span> 角色 ROLE</label>
+            <div class="chip-options" data-option-group="role">
+              <button type="button" class="select-chip is-active" data-value="具啟發性的中學老師">中學老師</button>
+              <button type="button" class="select-chip" data-value="耐心的科普作家">科普作家</button>
+              <button type="button" class="select-chip" data-value="活動策劃人">活動策劃人</button>
+              <button type="button" class="select-chip" data-value="嚴謹的研究助理">研究助理</button>
+            </div>
+          </div>
+          <div class="control-group">
+            <label class="control-label" for="prompt-topic"><span>02</span> 任務 TASK</label>
+            <select id="prompt-topic" name="topic">
+              <option value="向同學解釋甚麼是生成式人工智能">解釋生成式人工智能</option>
+              <option value="設計一份為期七天的溫習計劃">設計七天溫習計劃</option>
+              <option value="為校園環保活動構思宣傳文案">構思校園宣傳文案</option>
+              <option value="示範如何查證一個網上流傳的科學說法">示範查證科學說法</option>
+            </select>
+          </div>
+          <div class="control-row">
+            <div class="control-group">
+              <label class="control-label" for="prompt-audience"><span>03</span> 受眾 AUDIENCE</label>
+              <select id="prompt-audience" name="audience">
+                <option value="中一至中三學生">中一至中三學生</option>
+                <option value="小學生">小學生</option>
+                <option value="沒有科技背景的公眾">一般公眾</option>
+                <option value="需要快速掌握重點的教師">教師</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label class="control-label" for="prompt-format"><span>04</span> 格式 FORMAT</label>
+              <select id="prompt-format" name="format">
+                <option value="五個短段落">五個短段落</option>
+                <option value="有標題的步驟清單">步驟清單</option>
+                <option value="三欄比較表">比較表</option>
+                <option value="老師與學生的對話">對話示例</option>
+              </select>
+            </div>
+          </div>
+          <fieldset class="constraint-group">
+            <legend class="control-label"><span>05</span> 安全與品質限制 GUARDRAILS</legend>
+            <label><input type="checkbox" value="不確定時要明說，不可捏造資料或來源" checked><span>不捏造資料</span></label>
+            <label><input type="checkbox" value="至少加入一個貼近校園生活的例子" checked><span>加入生活例子</span></label>
+            <label><input type="checkbox" value="重要事實要提醒我查證可靠來源"><span>提醒查證</span></label>
+            <label><input type="checkbox" value="最後列出兩個可以繼續追問的問題"><span>延伸提問</span></label>
+          </fieldset>
+          <div class="builder-actions">
+            <button class="copy-button" id="copy-prompt" type="button"><span>複製提示詞</span><b>COPY</b></button>
+            <button class="save-button" id="save-prompt" type="button">存入本機草稿</button>
+          </div>
+        </form>
+
+        <aside class="prompt-terminal" aria-labelledby="prompt-output-title">
+          <div class="terminal-bar"><i></i><i></i><i></i><span>prompt_compiler.exe</span><b>LIVE</b></div>
+          <div class="terminal-body">
+            <div class="terminal-user"><span>YOU</span><p id="prompt-output-title">正在等待指令零件...</p></div>
+            <pre id="prompt-output" aria-live="polite"></pre>
+          </div>
+          <div class="clarity-panel">
+            <div class="clarity-head"><span>清晰度指針 CLARITY</span><b><span id="clarity-value">60</span>%</b></div>
+            <div class="clarity-track"><span id="clarity-bar"></span></div>
+            <p id="clarity-message">已結合角色、任務、受眾和格式。</p>
+          </div>
+          <div class="parts-row" aria-label="已包含的提示詞零件">
+            <span data-part="role">角色</span><span data-part="task">任務</span><span data-part="audience">受眾</span><span data-part="format">格式</span><span data-part="guardrail">限制</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section scanner-section" id="scanner" aria-labelledby="scanner-title">
+      <div class="scanner-layout">
+        <div class="scanner-copy reveal">
+          <p class="section-code">MODULE_02 // RESPONSE SCANNER</p>
+          <h2 id="scanner-title">AI 回覆偵錯掃描：<span>自信不等於正確</span></h2>
+          <p>下面是一段 AI 回覆。點擊你認為「需要查證、過度肯定或可能捏造」的片段，把它們標記成可疑訊號，再提交掃描。</p>
+          <div class="scanner-legend">
+            <span><i class="safe-dot"></i> 點擊可疑片段</span>
+            <span><i class="flag-dot"></i> 已標記訊號</span>
+          </div>
+          <button class="scan-submit" id="scan-submit" type="button">提交掃描 <span>SCAN ▶</span></button>
+          <button class="scan-reset" id="scan-reset" type="button">重新掃描</button>
+        </div>
+
+        <div class="scanner-console reveal">
+          <div class="scan-window">
+            <div class="scan-top"><span>AI_RESPONSE_042.txt</span><b id="scan-status">READY</b></div>
+            <div class="scan-lines" id="scan-lines" aria-label="可點擊標記的 AI 回覆"></div>
+          </div>
+          <div class="scan-result" id="scan-result" aria-live="polite">
+            <div class="scan-score"><span>偵錯分數</span><b id="scan-score">--</b><small>/ 100</small></div>
+            <div>
+              <h3 id="scan-result-title">等待掃描</h3>
+              <p id="scan-result-text">找出所有紅旗訊號；錯標安全內容會被扣分。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sprint-section" id="sprint" aria-labelledby="sprint-title">
+      <div class="sprint-head reveal">
+        <p class="section-code">MODULE_03 // CLARITY SPRINT</p>
+        <h2 id="sprint-title">清晰度衝刺：<span>30 秒，判斷這句提示夠不夠清楚</span></h2>
+        <p>看到提示詞後，快速判斷它屬於「清楚可執行」還是「太模糊」。連對可累積連擊，但準確比速度重要。</p>
+      </div>
+
+      <div class="sprint-machine reveal">
+        <aside class="sprint-stats">
+          <div><span>剩餘時間</span><b id="sprint-time">30</b><small>SECONDS</small></div>
+          <div><span>得分</span><b id="sprint-score">0</b><small>POINTS</small></div>
+          <div><span>連擊</span><b id="sprint-streak">0</b><small>STREAK</small></div>
+        </aside>
+        <div class="sprint-stage">
+          <div class="sprint-progress"><span id="sprint-progress-bar"></span></div>
+          <p class="sprint-counter">第 <b id="sprint-current">0</b> / <b id="sprint-total">8</b> 回合</p>
+          <div class="sprint-prompt" id="sprint-prompt" aria-live="polite">按「啟動挑戰」開始計時。</div>
+          <div class="sprint-buttons">
+            <button class="sprint-choice clear" type="button" data-answer="clear" disabled><span>✓</span><b>夠清楚</b><small>CLEAR &amp; ACTIONABLE</small></button>
+            <button class="sprint-choice vague" type="button" data-answer="vague" disabled><span>?</span><b>太模糊</b><small>TOO VAGUE</small></button>
+          </div>
+          <div class="sprint-feedback" id="sprint-feedback" aria-live="polite"></div>
+          <button class="start-sprint" id="start-sprint" type="button"><span>啟動挑戰</span><b>START ▶</b></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto-section" aria-labelledby="manifesto-title">
+      <div class="manifesto-inner reveal">
+        <p class="section-code">FINAL_LOG // HUMAN IN THE LOOP</p>
+        <h2 id="manifesto-title">AI 可以幫你想，<br>但不能替你<span>承擔判斷</span>。</h2>
+        <p>提示詞的目的不是操控 AI 說出你想要的答案，而是把問題表達清楚，讓輸出更可檢查。遇到重要決定、健康、法律、學術引用或個人資料，仍要停下來查證、保護私隱，並由人作最後判斷。</p>
+        <div class="manifesto-tags"><span>ASK CLEARLY</span><span>CHECK SOURCES</span><span>PROTECT PRIVACY</span><span>STAY HUMAN</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><b>PROMPT<span>//</span>LAB</b><p>提示詞煉成所 · 人工智能素養互動專題</p></div>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
