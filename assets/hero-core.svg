@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 680" role="img" aria-labelledby="title desc">
+  <title id="title">提示詞核心</title>
+  <desc id="desc">霓虹紫色晶片、青藍對話框、掃描眼睛和螢光黃提示詞方塊交疊成未來實驗室插畫。</desc>
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#22d3ee"/><stop offset=".6" stop-color="#7c5cff"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7c5cff" stroke-opacity=".14"/></pattern>
+    <style>
+      .float1{animation:f1 5s ease-in-out infinite;transform-origin:center}.float2{animation:f2 6.2s ease-in-out infinite;transform-origin:center}.pulse{animation:p 2.6s ease-in-out infinite}.dash{stroke-dasharray:8 13;animation:move 18s linear infinite}
+      @keyframes f1{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-11px) rotate(1deg)}}@keyframes f2{0%,100%{transform:translateY(0) rotate(3deg)}50%{transform:translateY(9px) rotate(-1deg)}}@keyframes p{0%,100%{opacity:.45}50%{opacity:1}}@keyframes move{to{stroke-dashoffset:-210}}
+      @media(prefers-reduced-motion:reduce){.float1,.float2,.pulse,.dash{animation:none}}
+    </style>
+  </defs>
+  <rect x="34" y="34" width="652" height="612" rx="44" fill="url(#grid)" stroke="#7c5cff" stroke-opacity=".34" stroke-width="2"/>
+  <circle cx="365" cy="355" r="275" fill="none" stroke="#7c5cff" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="365" cy="355" r="218" fill="none" stroke="#22d3ee" stroke-opacity=".26" stroke-width="2" stroke-dasharray="8 13"/>
+  <circle cx="365" cy="355" r="150" fill="url(#core)" opacity=".82"/>
+
+  <g class="float2" transform="translate(64 214) rotate(-7 180 160)">
+    <rect width="320" height="300" rx="30" fill="#121426" stroke="#7c5cff" stroke-width="4"/>
+    <rect x="19" y="19" width="282" height="262" rx="19" fill="none" stroke="#22d3ee" stroke-opacity=".35" stroke-width="2"/>
+    <circle cx="72" cy="64" r="8" fill="#ff4d9d"/><circle cx="100" cy="64" r="8" fill="#d9ff4f"/><circle cx="128" cy="64" r="8" fill="#22d3ee"/>
+    <path d="M54 108h140M54 140h206M54 172h116M54 204h184M54 236h150" stroke="#e9e7ff" stroke-opacity=".72" stroke-width="10" stroke-linecap="round"/>
+    <rect x="176" y="108" width="75" height="10" rx="5" fill="#ff4d9d"/>
+    <rect x="176" y="222" width="105" height="10" rx="5" fill="#d9ff4f"/>
+  </g>
+
+  <g class="float1" transform="translate(340 70) rotate(7 170 170)">
+    <path d="M55 0h290a42 42 0 0 1 42 42v198a42 42 0 0 1-42 42H176l-67 55 15-55H55a42 42 0 0 1-42-42V42A42 42 0 0 1 55 0Z" fill="#d9ff4f" stroke="#08090f" stroke-width="5"/>
+    <text x="196" y="112" text-anchor="middle" font-family="monospace" font-size="25" font-weight="700" fill="#08090f">ROLE + TASK</text>
+    <text x="196" y="153" text-anchor="middle" font-family="monospace" font-size="25" font-weight="700" fill="#08090f">CONTEXT + FORMAT</text>
+    <path d="M94 185h204" stroke="#08090f" stroke-width="4" stroke-dasharray="4 8"/>
+    <text x="196" y="220" text-anchor="middle" font-family="monospace" font-size="18" font-weight="700" fill="#08090f">PROMPT CHIP // v1.0</text>
+  </g>
+
+  <g class="pulse" filter="url(#glow)">
+    <circle cx="510" cy="435" r="93" fill="#101126" stroke="#22d3ee" stroke-width="10"/>
+    <path d="M438 436c42-48 101-48 145 0-44 48-103 48-145 0Z" fill="none" stroke="#22d3ee" stroke-width="9"/>
+    <circle cx="510" cy="436" r="37" fill="#22d3ee"/><circle cx="510" cy="436" r="17" fill="#08090f"/><circle cx="520" cy="425" r="7" fill="#fff"/>
+  </g>
+
+  <g transform="translate(92 500) rotate(3)">
+    <rect width="218" height="93" rx="17" fill="#ff4d9d" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+    <text x="24" y="39" font-family="monospace" font-size="16" fill="#fff" opacity=".75">STATUS</text>
+    <text x="24" y="70" font-family="monospace" font-size="25" font-weight="700" fill="#fff">VERIFY: ON</text>
+  </g>
+  <path class="dash" d="M168 184C300 144 436 166 518 295S519 526 327 578" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#fff"><circle cx="105" cy="128" r="5"/><circle cx="631" cy="174" r="4"/><circle cx="598" cy="580" r="5"/></g>
+</svg>
